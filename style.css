@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Garante altura total da tela */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Estrutura principal */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    background-color: #b43131;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV */
+nav {
+    background-color: #b43131;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN (empurra o footer) */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* SEÇÕES */
+.destaque,
+.servicos,
+.horarios,
+.ifood-box,
+.localizacao-card,
+.servicos-card,
+.sobre-card {
+    background-color: white;
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    padding: 60px;
+    border-radius: 8px;
+}
+
+/* LISTAS */
+.servicos ul,
+.lista-servicos {
+    padding: 0;
+}
+
+.lista-servicos {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.lista-servicos li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.lista-servicos li:last-child {
+    border-bottom: none;
+}
+
+/* HORÁRIOS */
+.dia {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.dia:last-child {
+    border-bottom: none;
+}
+
+.fechado strong {
+    color: red;
+}
+
+/* BOTÕES */
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe5d;
+}
+
+.ifood-btn {
+    display: inline-block;
+    background-color: #ea1d2c;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ifood-btn:hover {
+    background-color: #c41622;
+}
+
+.maps-btn {
+    display: inline-block;
+    background-color: #1a73e8;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.maps-btn:hover {
+    background-color: #1558b0;
+}
+
+/* TEXTO */
+.obs {
+    font-size: 12px;
+    color: #666;
+    margin-top: 15px;
+}
+
+.endereco {
+    margin: 20px 0;
+}
+
+.missao {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* FOOTER (colado embaixo) */
+footer {
+    background-color: #b43131;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
